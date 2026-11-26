@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freire Soluções Técnicas | Eletricista em Guarulhos - SP</title>
+  <meta name="description" content="Freire Soluções Técnicas no Jardim Guimarães, Guarulhos - SP. Serviços elétricos residenciais, comerciais e prediais, quadros de distribuição, padrão de entrada, iluminação e manutenção preventiva. Nota 4,9 no Google." />
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f3e5ab;
+      --gold-dark: #a6821c;
+      --black: #09090b;
+      --card-bg: #121217;
+      --border: #272730;
+      --text-muted: #a1a1aa;
+      --whatsapp: #25d366;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: var(--black); color: #fafafa; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Topbar */
+    .topbar {
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-dark));
+      color: #09090b;
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    /* Header */
+    header {
+      background: rgba(9, 9, 11, 0.96);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 16px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-badge {
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      letter-spacing: 0.8px;
+    }
+    .logo-text strong {
+      display: block;
+      font-size: 1.12rem;
+      letter-spacing: 0.5px;
+      color: var(--gold-light);
+    }
+    .logo-text span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+    .btn-header {
+      background: var(--whatsapp);
+      color: #09090b;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.18), transparent 55%), var(--black);
+      padding: 64px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: var(--gold-light);
+    }
+    h1 {
+      font-size: 2.45rem;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      font-weight: 900;
+    }
+    h1 strong { color: var(--gold); }
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.08rem;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn-primary {
+      background: var(--whatsapp);
+      color: #09090b;
+      font-weight: 800;
+      padding: 15px 26px;
+      border-radius: 10px;
+      font-size: 1.02rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-gold {
+      background: transparent;
+      border: 2px solid var(--gold);
+      color: var(--gold-light);
+      font-weight: 700;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+    .hero-card {
+      background: var(--card-bg);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-top: 4px solid var(--gold);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .hero-card h3 { font-size: 1.2rem; margin-bottom: 14px; color: var(--gold-light); }
+    .hero-card ul { list-style: none; display: grid; gap: 11px; color: #e4e4e7; font-size: 0.96rem; }
+    .hero-card li::before { content: "⚡ "; color: var(--gold); font-weight: bold; }
+
+    /* Sections */
+    section { padding: 60px 24px; max-width: 1120px; margin: 0 auto; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title span {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .section-title h2 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+    .section-title p { color: var(--text-muted); }
+
+    /* Services Grid */
+    .grid-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--gold); }
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-bottom: 14px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; color: var(--gold-light); }
+    .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    /* Differentials */
+    .diff-box {
+      background: linear-gradient(135deg, #18181f, #231e12);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 18px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      text-align: center;
+    }
+    .diff-item h4 { font-size: 1.8rem; font-weight: 900; color: var(--gold); }
+    .diff-item p { font-size: 0.95rem; color: #e4e4e7; }
+
+    /* Location & Hours */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .location-info h3 { font-size: 1.5rem; margin-bottom: 14px; color: var(--gold-light); }
+    .location-info p { color: #d4d4d8; margin-bottom: 10px; font-size: 0.97rem; }
+    .hours-box {
+      background: rgba(212, 175, 55, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0 20px;
+    }
+    .hours-box strong { color: var(--gold-light); display: block; margin-bottom: 4px; }
+    .map-frame {
+      width: 100%;
+      height: 295px;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: #050507;
+      border-top: 1px solid #1f1f26;
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Floating WhatsApp */
+    .float-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #09090b;
+      font-weight: 800;
+      padding: 14px 20px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.55);
+      z-index: 200;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-inner, .location-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    Jardim Guimarães • Guarulhos - SP | Seg a Sex: 08h às 17:30 • Sáb: 09h às 12h | WhatsApp: (11) 96874-1492
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-badge">FST</div>
+        <div class="logo-text">
+          <strong>FREIRE SOLUÇÕES TÉCNICAS</strong>
+          <span>Serviços Elétricos &amp; Manutenção</span>
+        </div>
+      </div>
+      <a class="btn-header" href="https://wa.me/5511968741492?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Freire%20Solu%C3%A7%C3%B5es%20T%C3%A9cnicas%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank">
+        WhatsApp Direto
+      </a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge-gold">★★★★★ Nota 4,9 no Google • Segurança e Precisão Elétrica</div>
+        <h1>Soluções elétricas com <strong>segurança</strong>, critério técnico e confiança</h1>
+        <p>
+          A <strong>Freire Soluções Técnicas</strong> atua no Jardim Guimarães e região com serviços elétricos residenciais, comerciais e prediais, entregando instalações bem-feitas, diagnósticos precisos e atendimento direto.
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://wa.me/5511968741492?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20com%20a%20Freire%20Solu%C3%A7%C3%B5es%20T%C3%A9cnicas." target="_blank">
+            Solicitar Orçamento no WhatsApp
+          </a>
+          <a class="btn-gold" href="#servicos">Ver Serviços</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Por que escolher a Freire Soluções Técnicas?</h3>
+        <ul>
+          <li>Avaliação 4,9 estrelas pelos clientes no Google</li>
+          <li>Execução limpa, organizada e focada em segurança</li>
+          <li>Atendimento de segunda a sexta (08h–17:30) e sábado (09h–12h)</li>
+          <li>Diagnóstico de falhas, curtos e sobrecargas sem achismo</li>
+          <li>Orçamento claro e direto pelo WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="section-title">
+      <span>Serviços Elétricos</span>
+      <h2>Manutenção, Instalação e Diagnóstico Técnico</h2>
+      <p>Atendimento focado em segurança, durabilidade e bom acabamento para o seu imóvel</p>
+    </div>
+
+    <div class="grid-services">
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Instalações Elétricas</h3>
+        <p>Instalação de circuitos, tomadas, interruptores, chuveiros, ventiladores, luminárias e pontos elétricos em geral.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔌</div>
+        <h3>Quadros de Distribuição e Disjuntores</h3>
+        <p>Montagem, organização e substituição de disjuntores, DPS, IDR e quadros elétricos com balanceamento de carga.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔍</div>
+        <h3>Diagnóstico de Falhas e Curtos</h3>
+        <p>Identificação de quedas de energia, disjuntores desarmando, aquecimento de fiação e fuga de corrente.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💡</div>
+        <h3>Iluminação Interna e Externa</h3>
+        <p>Instalação de luminárias, fitas de LED, refletores, sensores de presença e projetos de iluminação funcional.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🏢</div>
+        <h3>Manutenção Residencial e Comercial</h3>
+        <p>Atendimento para casas, sobrados, comércios, escritórios e pequenos empreendimentos com foco em continuidade.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🛠</div>
+        <h3>Adequações e Revisão Preventiva</h3>
+        <p>Troca de fiação antiga ou desgastada, aterramento e revisão preventiva para reduzir riscos elétricos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="diff-box">
+      <div class="diff-item">
+        <h4>4,9 ★</h4>
+        <p>Nota média de avaliação no Google</p>
+      </div>
+      <div class="diff-item">
+        <h4>Seg a Sáb</h4>
+        <p>Atendimento técnico com horário definido</p>
+      </div>
+      <div class="diff-item">
+        <h4>Guarulhos</h4>
+        <p>Base no Jardim Guimarães • R. Alto do Parnaíba, 46</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="localizacao">
+    <div class="location-grid">
+      <div class="location-info">
+        <h3>Localização e Horários</h3>
+        <p><strong>Freire Soluções Técnicas</strong></p>
+        <p>R. Alto do Parnaíba, 46 - Jardim Guimarães, Guarulhos - SP • CEP 07056-200</p>
+        <p><strong>WhatsApp / Telefone:</strong> (11) 96874-1492</p>
+
+        <div class="hours-box">
+          <strong>Horário de Funcionamento:</strong>
+          Segunda a Sexta: 08:00 às 17:30<br />
+          Sábado: 09:00 às 12:00
+        </div>
+
+        <a class="btn-primary" href="https://wa.me/5511968741492?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento%20com%20a%20Freire%20Solu%C3%A7%C3%B5es%20T%C3%A9cnicas." target="_blank">
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+      <div>
+        <iframe
+          class="map-frame"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=R.+Alto+do+Parnaiba,+46+-+Jardim+Guimaraes,+Guarulhos+-+SP,+07056-200&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Freire Soluções Técnicas • R. Alto do Parnaíba, 46 - Jardim Guimarães, Guarulhos - SP • Todos os direitos reservados.
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/5511968741492?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Freire%20Solu%C3%A7%C3%B5es%20T%C3%A9cnicas%20e%20quero%20um%20or%C3%A7amento." target="_blank">
+    💬 Orçamento WhatsApp
+  </a>
+
+</body>
+</html>
